@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b43">
+<meta name="description" content="Engineering portfolio of Chason Nix, mechanical engineering student at the University of Mississippi with a manufacturing emphasis.">
+<title>Chason Nix | Engineering Portfolio</title>
+<style>
+:root{--navy:#102b43;--navy2:#173b58;--blue:#1e526f;--cyan:#62c5e3;--ink:#182532;--muted:#62717e;--paper:#f1f3f5;--white:#fff;--line:#d9e0e5;--shadow:0 12px 32px rgba(16,43,67,.10);--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55}a{color:inherit}button{font:inherit}.site-nav{height:72px;background:rgba(16,43,67,.97);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #0a1d2d22}.brand{font-family:var(--serif);font-size:21px;font-weight:bold;text-decoration:none;letter-spacing:.2px}.brand span{color:var(--cyan)}.nav-links{display:flex;gap:27px;align-items:center}.nav-links a{text-decoration:none;color:#eaf1f5;font-size:13px;letter-spacing:.4px}.nav-links a:hover{color:var(--cyan)}.menu-btn{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:5px;padding:7px 10px}
+.hero{min-height:590px;position:relative;display:flex;align-items:center;overflow:hidden;background:var(--navy);color:#fff}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,27,44,.82),rgba(9,27,44,.62)),url('https://raw.githubusercontent.com/chasonnix/engineering/main/Shop%20Floor%20Picture.png') center/cover no-repeat;filter:saturate(.75)}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,29,47,.65),transparent 45%)}.hero-inner{position:relative;z-index:1;width:min(1120px,90%);margin:0 auto;padding:72px 0 58px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:bold;letter-spacing:2.5px;text-transform:uppercase}.hero h1{font:700 clamp(48px,8vw,88px)/1.03 var(--serif);margin:18px 0 16px;max-width:850px;letter-spacing:-1.6px}.hero-sub{font-size:18px;color:#e4edf3;max-width:660px;margin:0 0 36px}.hero-meta{display:grid;grid-template-columns:1fr 1.2fr 1.35fr;max-width:930px;border:1px solid #dbe6ed88;background:#102b4380;backdrop-filter:blur(5px)}.meta-cell{padding:17px 20px;border-right:1px solid #dbe6ed88}.meta-cell:last-child{border:0}.meta-label{display:block;color:var(--cyan);font-size:10px;letter-spacing:1.7px;font-weight:bold;margin-bottom:5px}.meta-cell strong{font-size:16px;font-weight:600}.meta-cell small{display:block;color:#d7e2e9;font-size:13px}.hero-actions{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border:1px solid var(--cyan);background:var(--cyan);color:#102b43;text-decoration:none;font-weight:bold;font-size:13px;border-radius:2px;transition:.2s}.btn:hover{background:#fff;border-color:#fff}.btn.ghost{background:transparent;color:#fff;border-color:#ffffff88}.btn.ghost:hover{background:#ffffff18;border-color:#fff}
+main{max-width:1180px;margin:0 auto;padding:0 26px}.section{padding:76px 0 12px}.section-head{background:var(--navy);color:white;padding:27px 32px 24px;margin:0 0 24px;position:relative}.section-head:after{content:"";position:absolute;left:32px;bottom:0;width:62px;height:4px;background:var(--cyan)}.section-head h2{font:700 clamp(30px,4vw,42px)/1.1 var(--serif);margin:0 0 8px}.section-head p{margin:0;color:#d6e1e8;font-size:14px}.section-head p b{color:var(--cyan)}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.panel,.project{background:#fff;box-shadow:var(--shadow);border:1px solid #e5eaee}.panel h3{margin:0;background:var(--navy);color:#fff;padding:13px 18px;font-size:18px;font-weight:600}.panel-body{padding:18px 21px}.panel ul,.project ul{padding-left:19px;margin:0}.panel li,.project li{margin:0 0 7px}.panel li:last-child,.project li:last-child{margin-bottom:0}.soft-title{font-weight:bold;color:var(--navy);font-size:16px;margin:0 0 8px}.skill-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}.resume-card{display:flex;flex-direction:column}.resume-card img{width:100%;height:100%;max-height:360px;object-fit:contain;object-position:top;background:#f6f7f8;padding:8px}.resume-link{display:block;text-align:center;background:var(--navy);color:white;padding:12px;text-decoration:none;font-size:13px;font-weight:bold;letter-spacing:.5px}.cert-card{display:grid;grid-template-columns:130px 1fr;gap:18px;align-items:center;padding:20px;background:#fff;box-shadow:var(--shadow);border:1px solid #e5eaee}.cert-card img{width:100%;max-height:130px;object-fit:contain}.cert-card h3{margin:0 0 4px;color:var(--navy);font-size:17px}.cert-card p{margin:0;color:var(--muted);font-size:13px}.tag{display:inline-block;margin-top:9px;color:#18506c;background:#e4f5fa;padding:4px 8px;font-size:10px;font-weight:bold;letter-spacing:.7px;text-transform:uppercase}
+.project{overflow:hidden;display:flex;flex-direction:column}.project-media{position:relative;background:#e9eef1;min-height:190px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;overflow:hidden}.project-media.single{grid-template-columns:1fr}.project-media img{width:100%;height:220px;object-fit:cover;display:block;cursor:zoom-in;transition:transform .35s}.project-media img.contain{object-fit:contain;padding:16px;background:#f8f9fa}.project-media img:hover{transform:scale(1.025)}.project-content{padding:20px 22px 22px;flex:1}.project-kicker{font-size:10px;color:#2b8eae;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}.project h3{font:700 23px/1.15 var(--serif);color:var(--navy);margin:5px 0 8px}.project .overview{font-size:13px;color:var(--muted);margin:0 0 14px}.project h4{font-size:13px;color:var(--navy);margin:14px 0 6px}.project li{font-size:13px;color:#354452}.project .project-content>ul{font-size:13px}.project.wide{grid-column:1/-1}.project.wide .project-media{grid-template-columns:repeat(3,minmax(0,1fr))}.project.wide .project-media img{height:230px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:17px}.metric{background:#edf5f8;border-left:3px solid var(--cyan);padding:12px}.metric strong{display:block;color:var(--navy);font:700 27px var(--serif)}.metric span{font-size:11px;color:#526574}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.step{background:#f0f4f6;padding:13px}.step b{color:#2185a5;font-size:12px;letter-spacing:1px}.step strong{display:block;color:var(--navy);margin:3px 0;font-size:14px}.step span{font-size:12px;color:#586875}
+.timeline{display:grid;gap:18px}.role{background:#fff;box-shadow:var(--shadow);padding:22px 25px;border-left:4px solid var(--cyan)}.role-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.role h3{margin:0;color:var(--navy);font-size:19px}.role .company{font-weight:bold;color:#287d9b;font-size:14px}.role .date{font-size:12px;color:var(--muted)}.role ul{margin:13px 0 0;padding-left:20px}.role li{margin:0 0 7px;font-size:14px}
+.gallery-modal{position:fixed;inset:0;background:#061725ed;display:none;align-items:center;justify-content:center;z-index:50;padding:24px}.gallery-modal.open{display:flex}.gallery-modal img{max-width:min(1100px,94vw);max-height:86vh;object-fit:contain;box-shadow:0 20px 70px #0008}.modal-close{position:absolute;right:25px;top:18px;color:#fff;background:none;border:1px solid #ffffff77;border-radius:50%;width:42px;height:42px;font-size:25px;cursor:pointer}.modal-caption{position:absolute;bottom:18px;color:#dce8ef;font-size:13px}.coming{background:#fff;border:1px dashed #9aabb7;padding:35px;text-align:center;color:var(--muted)}.coming strong{display:block;font:700 23px var(--serif);color:var(--navy);margin-bottom:6px}
+footer{margin-top:80px;background:var(--navy);color:#e5edf2;padding:38px max(5vw,24px);display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}footer strong{font:700 24px var(--serif)}footer p{margin:5px 0 0;color:#b9c9d4;font-size:13px}footer a{color:var(--cyan);text-decoration:none}.to-top{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border:0;background:var(--navy);color:#fff;font-size:20px;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:850px){.nav-links{gap:14px}.nav-links a{font-size:12px}.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:560px}.hero-meta{grid-template-columns:1fr 1fr}.meta-cell:nth-child(2){border-right:0}.meta-cell:last-child{grid-column:1/-1;border-top:1px solid #dbe6ed88}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.site-nav{height:64px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:18px 24px 22px;flex-direction:column;align-items:flex-start;gap:17px}.nav-links.open{display:flex}.hero{min-height:630px}.hero-inner{padding:55px 0}.hero h1{font-size:51px}.hero-sub{font-size:16px}.hero-meta{grid-template-columns:1fr}.meta-cell{border-right:0;border-bottom:1px solid #dbe6ed88}.meta-cell:last-child{grid-column:auto;border-top:0}.grid.two,.grid.three,.skill-cols{grid-template-columns:1fr}.section{padding-top:54px}.section-head{padding:24px 22px}.section-head:after{left:22px}.project.wide .project-media{grid-template-columns:1fr 1fr}.project-media img,.project.wide .project-media img{height:180px}.cert-card{grid-template-columns:100px 1fr;padding:15px}.metrics{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}main{padding:0 16px}}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+<a class="brand" href="#top">CHASON NIX<span>.</span></a>
+<button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">Menu</button>
+<div class="nav-links" id="navLinks">
+<a href="#experience">EXPERIENCE</a><a href="#certifications">CERTIFICATIONS</a><a href="#internships">INTERNSHIPS</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
+</div>
+</nav>
+<header class="hero" id="top">
+<div class="hero-inner">
+<div class="eyebrow">Mechanical Engineering · Manufacturing</div>
+<h1>Engineering<br>Portfolio</h1>
+<p class="hero-sub">A collection of engineering coursework, manufacturing experience, CAD projects, and process-improvement work.</p>
+<div class="hero-meta">
+<div class="meta-cell"><span class="meta-label">ENGINEER</span><strong>Chason Nix</strong><small><a href="mailto:chasonnix06@gmail.com">chasonnix06@gmail.com</a></small></div>
+<div class="meta-cell"><span class="meta-label">INSTITUTION</span><strong>University of Mississippi</strong><small>Oxford, MS</small></div>
+<div class="meta-cell"><span class="meta-label">DEGREE</span><strong>B.S. Mechanical Engineering</strong><small>Emphasis in Manufacturing</small></div>
+</div>
+<div class="hero-actions"><a class="btn" href="#projects">VIEW PROJECTS</a><a class="btn ghost" href="Engineering%20Portfolio%20(V3).pdf" target="_blank" rel="noopener">VIEW PORTFOLIO PDF ↗</a></div>
+</div>
+</header>
+<main>
+<section class="section" id="experience">
+<div class="section-head"><h2>Experience</h2><p><b>Overview:</b> core engineering coursework, manufacturing and lean methods, and software proficiency</p></div>
+<div class="grid three">
+<div class="panel"><h3>Engineering</h3><div class="panel-body"><ul><li>CAD</li><li>Statics</li><li>Mechanics of Materials</li><li>Materials Science</li><li>Thermodynamics</li><li>Electric Circuits</li></ul></div></div>
+<div class="panel"><h3>Manufacturing &amp; Lean</h3><div class="panel-body"><ul><li>Manufacturing Processes</li><li>Continuous Flow</li><li>Plant Layouts</li><li>Process Optimization</li><li>5S &amp; Standardized Work</li><li>Takt Time &amp; Time Studies</li><li>Value Stream Mapping</li><li>Spaghetti Diagrams</li></ul></div></div>
+<div class="panel"><h3>Software</h3><div class="panel-body"><ul><li>SOLIDWORKS</li><li>AutoCAD</li><li>MATLAB</li><li>Python</li><li>Excel</li></ul></div></div>
+</div>
+<div class="grid two" style="margin-top:18px">
+<div class="panel"><h3>Education</h3><div class="panel-body"><p class="soft-title">University of Mississippi · School of Engineering</p><p style="margin:0 0 5px">B.S. Mechanical Engineering</p><p style="margin:0;color:var(--muted);font-size:13px">Manufacturing emphasis · Oxford, Mississippi</p><p style="margin:12px 0 0;font-size:13px">Haley Barbour Center for Manufacturing Excellence</p><p style="margin:3px 0 0;font-size:13px">Sally McDonnell Barksdale Honors College</p></div></div>
+<div class="panel"><h3>Technical Focus</h3><div class="panel-body"><p style="margin:0;font-size:14px">Mechanical design, CAD modeling, engineering drawings, manufacturing processes, facility layouts, and continuous improvement.</p><div class="tag">Manufacturing Engineering</div> <div class="tag">CAD &amp; Design</div> <div class="tag">Process Improvement</div></div></div>
+</div>
+</section>
+<section class="section" id="certifications">
+<div class="section-head"><h2>Certifications</h2><p><b>Overview:</b> professional certifications and technical development</p></div>
+<div class="grid two">
+<div class="cert-card"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/CSWA%20Badge.png" alt="SOLIDWORKS CSWA certification badge" loading="lazy"><div><h3>SOLIDWORKS Design Associate (CSWA)</h3><p>November 2026 · Score: 240/240</p><span class="tag">CAD Certification</span></div></div>
+<div class="cert-card"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/TPS%20Certificate.png" alt="Toyota Production System certificate" loading="lazy"><div><h3>Toyota Production System</h3><p>January 2026</p><span class="tag">Manufacturing Certification</span></div></div>
+</div>
+<div class="grid two" style="margin-top:18px">
+<div class="project"><div class="project-media"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/CSWA%20Certificate.png" alt="CSWA certificate" loading="lazy"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/CSWA%20Score.png" alt="CSWA exam score" loading="lazy"></div><div class="project-content"><h3>CSWA Exam</h3><p class="overview">SOLIDWORKS part and assembly models completed for the Certified SOLIDWORKS Associate exam.</p></div></div>
+<div class="project"><div class="project-media single"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/TPS%20Certificate.png" alt="Toyota Production System certificate" loading="lazy"></div><div class="project-content"><h3>Toyota Production System</h3><p class="overview">Training in foundational Toyota Production System principles and manufacturing practices.</p></div></div>
+</div>
+</section>
+<section class="section" id="internships">
+<div class="section-head"><h2>Internships</h2><p><b>Overview:</b> two summer internships at Hol-Mac Corporation in manufacturing and continuous improvement</p></div>
+<div class="timeline">
+<article class="role">
+<div class="role-top"><div><h3>Manufacturing Engineer Intern</h3><div class="company">Hol-Mac Corporation · Bay Springs, MS</div></div><div class="date">June – August 2026</div></div>
+<ul>
+<li>Applied lean principles, inventory optimization, and visual management to improve production efficiency</li>
+<li>Designed a 3-component sign-holder assembly in SOLIDWORKS with drawings for saw, burn, and weld operations</li>
+<li>Engineered a high-capacity hose rack with 9 parts, 2 subweldments, 1 final assembly, and 20 overall drawings for manufacturing and assembly processes</li>
+<li>Redesigned a parking-lot layout, increasing capacity from 96 to 114 spaces (+18.8%)</li>
+<li>Developed a mast-cart forklift attachment in SOLIDWORKS to improve load stability and material-handling safety</li>
+</ul>
+</article>
+<article class="role">
+<div class="role-top"><div><h3>Continuous Improvement Intern</h3><div class="company">Hol-Mac Corporation · Bay Springs, MS</div></div><div class="date">May – August 2025</div></div>
+<ul>
+<li>Built 3D models and facility layouts in SOLIDWORKS to support manufacturing planning and process analysis</li>
+<li>Conducted time studies, spaghetti diagrams, and value stream mapping to identify material movement and production bottlenecks</li>
+<li>Supported a new assembly process through current-state analysis and future-state layout recommendations</li>
+<li>Applied 5S and standardized-work practices and supported employee training in the Hol-Mac Production System</li>
+</ul>
+</article>
+</div>
+</section>
+<section class="section" id="projects">
+<div class="section-head"><h2>Engineering Projects</h2><p><b>Overview:</b> selected coursework, design projects, manufacturing work, and process optimization</p></div>
+<div class="grid two">
+<article class="project">
+<div class="project-media"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Nameplate%20Picture.png" alt="Manufactured metal nameplate" loading="lazy"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Nameplate%20Model.png" alt="SOLIDWORKS nameplate model" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">CAD · Fabrication</div><h3>Nameplate</h3><p class="overview">Designed in SOLIDWORKS and manufactured a personal nameplate from CAD to finished assembly.</p><div class="skill-cols"><div><h4>Design</h4><ul><li>Created 3 parts and 1 assembly</li><li>Used sketches, extrudes, cuts, Hole Wizard, and Toolbox fasteners</li><li>Applied mates to assemble components</li></ul></div><div><h4>Manufacturing</h4><ul><li>Laser-cut and engraved plates</li><li>Face-milled, drilled, tapped, and belt-ground parts</li><li>Welded side legs and completed final assembly</li></ul></div></div></div>
+</article>
+<article class="project">
+<div class="project-media"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/MakerSpace%20Picture.png" alt="University makerspace" loading="lazy"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Cutting%20Board%20Picture.png" alt="Woodworking project" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">Manufacturing Processes</div><h3>Product Realization Laboratory</h3><p class="overview">Hands-on lab paired with the manufacturing processes course.</p><div class="skill-cols"><div><h4>Sheet Metal &amp; Finishing</h4><ul><li>Performed bending and shearing</li><li>Compared elastic and plastic deformation</li><li>Applied powder coating</li></ul><h4>Woodworking &amp; CNC</h4><ul><li>Trimmed stock with a planer</li><li>Machined parts on a CNC wood router</li></ul></div><div><h4>Composites</h4><ul><li>Hand-laid carbon-fiber prepreg</li><li>Cured composite in an industrial oven</li><li>Waterjet-cut the finished part</li></ul><h4>Casting &amp; Molding</h4><ul><li>Observed metal casting and injection molding</li><li>Resin-cast plastic figures</li></ul></div></div></div>
+</article>
+<article class="project">
+<div class="project-media"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Tape%20Dispenser%20Picture%20(1).png" alt="Tape dispenser manufactured project" loading="lazy"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Tape%20Dispenser%20Picture%20(2).png" alt="Tape dispenser manufacturing process" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">Standardized Work · Fabrication</div><h3>Tape Dispenser</h3><p class="overview">Manufactured a tape dispenser and rewrote its work instructions to support standardized work.</p><div class="skill-cols"><div><h4>Legacy Instructions</h4><ul><li>Built the dispenser using outdated work instructions</li><li>Identified missing details that disrupted production</li><li>Evaluated the importance of clear, repeatable procedures</li></ul></div><div><h4>Revised Instructions</h4><ul><li>Added project description, materials, tools, and procedure</li><li>Improved process accuracy and clarity</li><li>Used sawing, drilling, deburring, forming, milling, turning, and sand blasting</li></ul></div></div></div>
+</article>
+<article class="project">
+<div class="project-media"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Support%20Fixture%20Model.PNG" alt="Support fixture CAD model" loading="lazy"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Connecting%20Rod%20Model.PNG" alt="Connecting rod CAD model" loading="lazy"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Angle%20Support%20Model.PNG" alt="Angle support CAD model" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">SOLIDWORKS · CAD</div><h3>Graphics / Solid Modeling (1 of 3)</h3><p class="overview">Built 3D CAD models and engineering drawings in SOLIDWORKS using design intent.</p><ul><li><b>Support Fixture:</b> placed features with Hole Wizard and applied parametric relations</li><li><b>Connecting Rod:</b> used part symmetry and produced a detailed engineering drawing</li><li><b>Angle Support:</b> implemented reference geometry</li></ul></div>
+</article>
+<article class="project">
+<div class="project-media"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Dryer%20Housing%20(Right-Side)%20Model.PNG" alt="Dryer housing CAD model" loading="lazy"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Cooling%20Fan%20Cover%20Model.PNG" alt="Cooling fan cover CAD model" loading="lazy"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Chess%20Piece%20Model.PNG" alt="Chess piece CAD model" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">SOLIDWORKS · CAD</div><h3>Graphics / Solid Modeling (2 of 3)</h3><p class="overview">Applied advanced part features and sheet-metal tools across a series of CAD models.</p><ul><li><b>Dryer Housing:</b> loft boss/base, swept boss/base, swept cut, and linear pattern</li><li><b>Cooling Fan Cover:</b> base flange/tab, edge flange, and sketched bend</li><li><b>Chess Piece:</b> revolved boss/base and circular pattern of an extruded cut</li></ul></div>
+</article>
+<article class="project">
+<div class="project-media"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Leveling%20Assembly%20Model.PNG" alt="Leveling assembly model" loading="lazy"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Leveling%20Assembly%20Drawing.PNG" alt="Leveling assembly engineering drawing" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">SOLIDWORKS · Assembly &amp; Motion</div><h3>Graphics / Solid Modeling (3 of 3)</h3><p class="overview">Designed a four-part wedge-style leveling assembly and created its drawing package.</p><ul><li>Modeled a base plate, sliding block, lifting block, and adjusting screw</li><li>Used the adjusting screw to drive the wedge-style lift</li><li>Applied a limit-distance mate to control lifting-block travel</li><li>Created exploded and assembled isometric views with a bill of materials</li></ul></div>
+</article>
+<article class="project">
+<div class="project-media"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Propane%20Tank%20Model.PNG" alt="SOLIDWORKS model" loading="lazy"><img class="contain" src="https://raw.githubusercontent.com/chasonnix/engineering/main/Widget%20Model.PNG" alt="SOLIDWORKS model" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">SOLIDWORKS · Certification</div><h3>CSWA Exam Models</h3><p class="overview">Part and assembly modeling completed in preparation for the SOLIDWORKS Design Associate exam.</p><p style="font-size:13px;color:var(--muted)">Earned the CSWA certification with a score of 240/240.</p></div>
+</article>
+<article class="project">
+<div class="project-media single"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/TCR%20Picture.png" alt="Hunter Engineering line optimization project" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">Lean Manufacturing · Team Project</div><h3>TCR Line Value Stream Optimization</h3><p class="overview">Optimized an assembly-line layout for linear, continuous workflow at Hunter Engineering Company.</p><ul><li>Worked on an 8-student team focused on the Hunter Engineering Tire Changer Revolution</li><li>Observed waste in waiting and motion, along with batch production</li><li>Built a current-state value stream map and line balance</li><li>Identified uneven cycle times, excess waiting, and opportunities to combine workstations</li></ul><div class="metrics"><div class="metric"><strong>6.25%</strong><span>Waiting-related cost, down from 54.55%</span></div><div class="metric"><strong>93.75%</strong><span>Value-added time, up from 45.45%</span></div><div class="metric"><strong>−1</strong><span>Operator after combining workstations</span></div></div></div>
+</article>
+<article class="project wide">
+<div class="project-media"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/ATV%20Project%20Graph%20(1).png" alt="ATV suspension simulation graph at 70 MPH" loading="lazy"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/ATV%20Project%20Graph%20(2).png" alt="ATV suspension simulation graph at 100 MPH" loading="lazy"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Shop%20Floor%20Picture.png" alt="Manufacturing engineering context" loading="lazy"></div>
+<div class="project-content"><div class="project-kicker">MATLAB · Simulink · Dynamic Systems</div><h3>ATV Simulation</h3><p class="overview">Optimized an ATV suspension in Simulink and MATLAB to minimize force transmitted to the driver.</p><div class="steps"><div class="step"><b>01</b><strong>Analyze</strong><span>Rider forces while an ATV crosses small hills</span></div><div class="step"><b>02</b><strong>Model</strong><span>Free-body diagrams of rider, seat, and ATV with springs and dampers</span></div><div class="step"><b>03</b><strong>Simulate</strong><span>Dynamic equations in a Simulink model driven by MATLAB code</span></div><div class="step"><b>04</b><strong>Optimize</strong><span>Varied damping, spring stiffness, and speed to minimize driver force</span></div></div><p style="margin:15px 0 0;font-size:13px;color:var(--muted)">Compared driver response at 70 MPH and 100 MPH while varying suspension spring stiffness.</p></div>
+</article>
+</div>
+<div class="coming" style="margin-top:18px"><strong>Boat Trailer Winch</strong>Design project from the graphics / solid modeling course · Project in progress</div>
+</section>
+<section class="section" id="contact">
+<div class="section-head"><h2>Contact</h2><p><b>Get in touch</b> · For engineering, manufacturing, and internship opportunities</p></div>
+<div class="panel"><div class="panel-body" style="display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap"><div><h3 style="background:none;color:var(--navy);padding:0;margin:0 0 5px">Chason Nix</h3><p style="margin:0;color:var(--muted);font-size:14px">Mechanical Engineering · University of Mississippi</p></div><a class="btn" href="mailto:chasonnix06@gmail.com">EMAIL CHASON</a></div></div>
+</section>
+</main>
+<footer><div><strong>Chason Nix</strong><p>Engineering Portfolio · University of Mississippi</p></div><div><a href="Engineering%20Portfolio%20(V3).pdf" target="_blank" rel="noopener">Portfolio PDF</a> &nbsp;·&nbsp; <a href="mailto:chasonnix06@gmail.com">Email</a></div></footer>
+<div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Image preview"><button class="modal-close" id="modalClose" aria-label="Close image preview">×</button><img id="modalImage" alt=""><div class="modal-caption" id="modalCaption"></div></div>
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+const modal=document.getElementById('galleryModal'),modalImg=document.getElementById('modalImage'),caption=document.getElementById('modalCaption');
+document.querySelectorAll('.project-media img,.cert-card img').forEach(img=>{img.addEventListener('click',()=>{modalImg.src=img.src;modalImg.alt=img.alt;caption.textContent=img.alt;modal.classList.add('open')})});
+function closeModal(){modal.classList.remove('open');modalImg.src=''}
+document.getElementById('modalClose').addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+const toTop=document.getElementById('toTop');window.addEventListener('scroll',()=>toTop.classList.toggle('show',window.scrollY>500));toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
