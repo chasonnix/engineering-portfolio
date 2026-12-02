@@ -40,6 +40,10 @@ footer{margin-top:80px;background:var(--navy);color:#e5edf2;padding:38px max(5vw
 #projects .project-intro .overview-bullets li{color:var(--muted);font-size:13px}
 #projects .project-detail>.project-content:not(.project-intro) ul{padding-left:19px}
 #projects .project-detail>.project-content:not(.project-intro) li{font-size:14px;color:#435360;margin-bottom:7px}
+#projects .project-feature.casting-group{grid-template-columns:minmax(230px,.82fr) minmax(0,1.18fr)}
+#projects .casting-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#projects .casting-images img{width:100%;height:155px;min-height:0;object-fit:contain;background:#f4f6f7;padding:5px;cursor:zoom-in}
+@media(max-width:620px){#projects .project-feature.casting-group{grid-template-columns:1fr}#projects .casting-images img{height:160px}}
 #projects .project-feature.tcr-image{display:block;padding:18px 25px}
 #projects .project-feature.tcr-image img{width:100%;height:auto;max-height:390px;object-fit:contain;background:#f4f6f7}
 #projects .project-detail>.project-content h4{font:700 18px var(--serif);margin:0 0 10px;color:var(--navy)}
@@ -125,10 +129,12 @@ footer{margin-top:80px;background:var(--navy);color:#e5edf2;padding:38px max(5vw
 <article class="project project-detail">
 <div class="project-content project-intro"><div class="project-kicker">Manufacturing Processes</div><h3>Product Realization Laboratory</h3><ul class="overview-bullets"><li>Hands-on lab projects exploring a range of manufacturing processes</li></ul></div>
 <div class="project-feature"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Clipboard%20Picture.png" alt="Clipboard manufacturing project" loading="lazy"><div><h4>Composites</h4><ul><li>Built up carbon-fiber prepreg thickness by hand lay-up</li><li>Baked inside an industrial oven to cure the resin</li><li>Cut the cured part to shape with a water jet</li><li>Saw how labor-intensive composite production is</li></ul></div></div>
-<div class="project-feature"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Metal%20Keychain%20Picture.png" alt="Metal Keychain manufacturing project" loading="lazy"><div><h4>Casting & Molding</h4><ul><li>Observed metal casting and plastic injection molding</li><li>Resin-cast Star Wars figures</li></ul></div></div>
-<div class="project-feature"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Injection%20Molding%20Picture.png" alt="Injection Molding manufacturing project" loading="lazy"><div><h4>Casting & Molding</h4><ul><li>Observed metal casting and plastic injection molding</li><li>Resin-cast Star Wars figures</li></ul></div></div>
-<div class="project-feature"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Plastic%20Casting%20Picture%20(1).png" alt="Plastic Casting manufacturing project" loading="lazy"><div><h4>Casting & Molding</h4><ul><li>Observed metal casting and plastic injection molding</li><li>Resin-cast Star Wars figures</li></ul></div></div>
-<div class="project-feature"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Plastic%20Casting%20Picture%20(2).png" alt="Plastic Casting manufacturing project" loading="lazy"><div><h4>Casting & Molding</h4><ul><li>Observed metal casting and plastic injection molding</li><li>Resin-cast Star Wars figures</li></ul></div></div>
+<div class="project-feature casting-group"><div class="casting-images">
+<img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Metal%20Keychain%20Picture.png" alt="Metal keychain casting project" loading="lazy">
+<img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Injection%20Molding%20Picture.png" alt="Plastic injection molding project" loading="lazy">
+<img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Plastic%20Casting%20Picture%20(1).png" alt="Resin casting project 1" loading="lazy">
+<img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Plastic%20Casting%20Picture%20(2).png" alt="Resin casting project 2" loading="lazy">
+</div><div><h4>Casting & Molding</h4><ul><li>Observed metal casting and plastic injection molding</li><li>Resin-cast Star Wars figures</li></ul></div></div>
 <div class="project-feature"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Cutting%20Board%20Picture.png" alt="Cutting Board manufacturing project" loading="lazy"><div><h4>Woodworking & CNC</h4><ul><li>Trimmed stock with a planer</li><li>Machined parts on a CNC wood router</li><li>Analyzed value-added vs. non-value-added time in the production sequence</li></ul></div></div>
 <div class="project-feature"><img src="https://raw.githubusercontent.com/chasonnix/engineering/main/Key%20Rack%20Picture.png" alt="Key Rack manufacturing project" loading="lazy"><div><h4>Sheet Metal & Finishing</h4><ul><li>Performed bending and shearing operations</li><li>Compared elastic vs. plastic deformation</li><li>Applied powder coating to the finished part</li></ul></div></div>
 </article>
